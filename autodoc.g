@@ -212,7 +212,7 @@
 
 #! @Section Solvability and congruence solvability for loops
 
-#! @Section Frattini subloop
+#! @Section Frattini subalgebra
 
 #! @Section Nuclear and central extensions of loops
 
