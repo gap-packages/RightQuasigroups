@@ -668,7 +668,7 @@ DeclareOperation( "LoopsUpToIsotopism", [ IsList, IsString ] );
 # AUTOTOPISM GROUPS OF RIGHT QUASIGROUPS
 # _____________________________________________________________________________
 
-#! @Section Autotopism groups of right quasigroups.
+#! @Section Autotopism groups of right quasigroups
 
 # RQ_HtpOnPairs( ls, t )
 # applies the first two components of the right quasigroup homotopism t to the list ls of length 2
