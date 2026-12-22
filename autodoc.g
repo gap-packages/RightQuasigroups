@@ -62,8 +62,8 @@
 #! &RightQuasigroups; uses three kinds of mappings: &GAP; mappings, transformations, and
 #! permutations. Transformations that represent mappings between two right quasigroups, as well as permutations
 #! that represent bijective mappings on a right quasigroup, are indexed either with respect to the order of elements in the
-#! source and range quasigroups (so called **canonical tranformations** and **canonical permutations**)
-#! or with respect to their parents (so called **parent tranformations** and **parent permutations**).
+#! source and range quasigroups (so called **canonical transformations** and **canonical permutations**)
+#! or with respect to their parents (so called **parent transformations** and **parent permutations**).
 #! See Chapter <Ref Chap="Chapter_Mappings"/>.
 
 #! <P/>The package works with parent permutations as much as possible, cf. Chapter <Ref Chap="Chapter_PermGroups"/>.
@@ -330,7 +330,7 @@
 
 #! @Chapter Libraries of loops, racks and quandles
 
-#! <P/>Libraries of small loops, racks an quandles form an integral part of &RightQuasigroups;.
+#! <P/>Libraries of small loops, racks and quandles form an integral part of &RightQuasigroups;.
 #! The algebras are stored in libraries up to isomorphism and, occasionally, up to isotopism.
 
 #! @Section *A typical library

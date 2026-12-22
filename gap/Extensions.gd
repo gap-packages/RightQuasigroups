@@ -13,7 +13,7 @@
 #! <P/>A loop $Q$ is an **extension**<Index>extension</Index> of $K$ by $F$ if
 #! $K$ is a normal subloop of $Q$ such that $Q/K$ is isomorphic to $F$.
 #! If $K$ is in the nucleus of $Q$ then the extension is **nuclear**<Index Subkey="nuclear">extension</Index>,
-#! while if $K$ is in the center of $Q$ then the enxtension is **central**<Index Subkey="central">extension</Index>.
+#! while if $K$ is in the center of $Q$ then the extension is **central**<Index Subkey="central">extension</Index>.
 
 #! <P/>If $K$, $F$ are loops then $\theta:F\times F\to K$ is a **loop cocycle**<Index>cocycle</Index>
 #! if $\theta(x,1_F)=\theta(1_F,x)=1_K$ for all $x\in F$. In &RightQuasigroups;, a loop cocycle is represented
@@ -46,7 +46,7 @@ DeclareOperation( "IsLoopCocycle", [ IsLoop, IsLoop, IsRectangularTable ] );
 #! standing for an automorphism of <Arg>K</Arg>),
 #! <Arg>theta</Arg> is an `nF` by `nF` matrix with entries in `[1..nK]`.
 #! We also support giving the first four arguments as a list.
-#! The loop is returned as index based loop with the underlying set equal to the carthesian product of
+#! The loop is returned as an index based loop with the underlying set equal to the cartesian product of
 #! the underlying sets of `K` and `F`, and with multiplication 
 #! `[a,x]*[b,y] = [a * b^phi[x] * theta[x,y], x*y ]`. 
 DeclareOperation( "LoopByNuclearExtension", [ IsLoop, IsLoop, IsList, IsRectangularTable ] );
@@ -164,7 +164,7 @@ DeclareOperation( "CentralExtensionByNormalSubloop", [ IsLoop, IsLoop ] );
 #! that is, $\theta-\mu\in\mathrm{Cob}_V(F,K)$.
 
 #! <P/>Finally, the group $G=\mathrm{Aut}(K)\times\mathrm{Aut}(F)$ acts on
-#! the cohomology group $\mathrm{Coc}_V(F,K)/\mathrm{Cob}_V(F,K)$ (details ommitted)
+#! the cohomology group $\mathrm{Coc}_V(F,K)/\mathrm{Cob}_V(F,K)$ (details omitted)
 #! and two central extensions are isomorphic if their cocycles lie in the same orbit of $G$.
 
 #! <P/>In &RightQuasigroups;, the elements of $\mathrm{Coc}_V(F,\mathbb Z_p)$
@@ -176,7 +176,7 @@ DeclareOperation( "CentralExtensionByNormalSubloop", [ IsLoop, IsLoop ] );
 #! @Returns a basis of the vector space of cocycles $\mathrm{Coc}_V(F,\mathbb Z_p)$, where <Arg>F</Arg> is a loop,
 #! <Arg>p</Arg> is a prime and $V$ is a variety of loops defined by the list of loop identities
 #! <Arg>equationalBasis</Arg>. It is checked that all identities of <Arg>equationalBasis</Arg> hold in the
-#! (multiplicative) cyclic group of order <Arg>p</Arg> and in the loop <Arg>F</Arg>, else en error message is generated.
+#! (multiplicative) cyclic group of order <Arg>p</Arg> and in the loop <Arg>F</Arg>, else an error message is generated.
 DeclareOperation( "LoopCocyclesInVariety", [ IsLoop, IsPosInt, IsList ] );
 
 #! @BeginExampleSession

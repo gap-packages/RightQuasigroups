@@ -19,7 +19,7 @@
 #! <Item>parentheses and brackets `(`, `[`, `{` and  `)`, `]`, `}` are allowed and they are all treated as `(` and `)`, respectively,</Item>
 #! <Item>the three binary operations have the same priority and if terms are not fully parenthesized, the term is parsed from right to left,
 #! (e.g., `x*y\z` is parsed as `(x*y)\z`) in accordance with &GAP; conventions for parsing of products,</Item>
-#! <Item>spaces are allowed and ignorred,</Item>
+#! <Item>spaces are allowed and ignored,</Item>
 #! <Item>no other characters are allowed.</Item>
 #! </List>
 

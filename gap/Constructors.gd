@@ -8,7 +8,7 @@
 
 #! <P/>Almost all constructors in &RightQuasigroups; (exceptions will be noted) allow an optional argument
 #! `constructorStyle`, a record that determines if the constructed right quasigroup will be index based
-#! (cf. Section <Ref Sect="Section_IndexBased"/>) and if the arguments of the constuctor will be checked. 
+#! (cf. Section <Ref Sect="Section_IndexBased"/>) and if the arguments of the constructor will be checked. 
 
 #! <P/>The default value of this optional record is `RQ_defaultConstructorStyle := rec( indexBased := true, checkArguments := false )`.
 #! This means that all created right quasigroups will be index based and no arguments of the constructors will be checked, 
@@ -19,7 +19,7 @@
 # `RQ_defaultConstructorStyle` is assumed in the code.
 
 #! <P/>The constructor style can also be specified as an optional argument of a given constructor,
-#! either direcly, e.g., `rec( indexBased := false, checkArguments := false )`,
+#! either directly, e.g., `rec( indexBased := false, checkArguments := false )`,
 #! or by inserting the record returned by `ConstructorStyle`. Furthermore, in the former case
 #! we allow the provided constructor style to be incomplete, that is, having only one (or none) of the
 #! components `indexBased` and `checkArguments`; the missing components are assumed to have default values then.
@@ -78,7 +78,7 @@ DeclareProperty( "IsQuasigroupMagma", IsMagma );
 DeclareProperty( "IsLoopMagma", IsMagma );
 
 #! <P/>We also support `IsLatinMagma` as a synonym of `IsQuasigroupMagma` since the multiplication
-#! table of quasigroups are Latin squares.
+#! tables of quasigroups are Latin squares.
 
 #! <P/>Note that an explicit check will be carried out by each of `IsRightQuasigroupMagma`,
 #! `IsLeftQuasigroupMagma`, `IsQuasigroupMagma` and `IsLoopMagma` even if the underlying magma
@@ -178,7 +178,7 @@ DeclareOperation( "RQ_AlgebraShell", [ IsOperation, IsCollection ] );
 #! If <Arg>Q</Arg> is not index based, it is assumed that `F!.mult` is bound.
 DeclareOperation( "RQ_AddDefaultOperations", [ IsRightQuasigroup ] );
 
-#! <P/>The following simple examples illustrates the approach, first for non-index based algebras:
+#! <P/>The following simple examples illustrate the approach, first for non-index based algebras:
 
 #! @BeginExampleSession
 #! gap> Q := RQ_AlgebraShell( IsRightQuasigroup, GF(5), rec( indexBased := false ) );
@@ -225,7 +225,7 @@ DeclareOperation( "RQ_AddDefaultOperations", [ IsRightQuasigroup ] );
 
 #! <P/>Given a right quasigroup `Q` of size $n$ with underlying set $S$, the <Index>Cayley table</Index>
 #! **Cayley table** of `Q` is the $n\times n$ array with rows and columns
-#! implictly labeled by the elements of (the sorted list) $S$
+#! implicitly labeled by the elements of (the sorted list) $S$
 #! such that the cell in row $x$ and column $y$ contains the element $xy\in S$.
 
 #! <P/>In accordance with &GAP; conventions, given a magma `M` of size $n$ with $m_i$ denoting the $i$th element of `M`,
@@ -312,7 +312,7 @@ DeclareOperation( "IsQuasigroupCayleyTable", [ IsRectangularTable ] );
 #! @Arguments ct
 #! @Returns `true` if <Arg>ct</Arg> is a Cayley table of a right quasigroup, quasigroup or loop, respectively,
 #! otherwise returns `false`.
-#! The underlying set it understood to be the ordered set of elements contained in the first column of <Arg>ct</Arg>.
+#! The underlying set is understood to be the ordered set of elements contained in the first column of <Arg>ct</Arg>.
 #! This is a logical choice for right quasigroups.
 DeclareOperation( "IsLoopCayleyTable", [ IsRectangularTable ] );
 
@@ -326,7 +326,7 @@ DeclareOperation( "IsLoopCayleyTable", [ IsRectangularTable ] );
 #! permuting its rows.
 
 #! <P/>A quasigroup Cayley table is <Index>normalized quasigroup Cayley table</Index>**normalized**
-#! if the entires in the first column and the entries in the first row are sorted. 
+#! if the entries in the first column and the entries in the first row are sorted. 
 #! Every right quasigroup Cayley table can be normalized by permuting its rows and columns.
 
 #! @Arguments ct
@@ -432,7 +432,7 @@ DeclareOperation( "LoopByCayleyTable", [ IsRectangularTable ] );
 #! </List>
 
 #! <P/>If the optional right division function is not given, it will be automatically inferred from
-#! the multiplication function. In case of quasigroups an loops,
+#! the multiplication function. In case of quasigroups and loops,
 #! if the optional left division function is not given, it will be automatically inferred from
 #! the multiplication function.
 #! Likewise, in case of loops, if the optional neutral element is not given, it will be automatically inferred
@@ -483,7 +483,7 @@ DeclareGlobalFunction( "IsQuasigroupFunction");
 #! If <Arg>rdiv</Arg> is given, it is checked that it is the right division
 #! on <Arg>S</Arg> corresponding to the multiplication <Arg>mult</Arg>. If <Arg>ldiv</Arg> is given,
 #! it is checked that it is the left division on <Arg>S</Arg> corresponding to the multiplication <Arg>mult</Arg>.
-#! If <Arg>one</Arg> is given, it is checked that it is is the neutral element with respect to <Arg>mult</Arg>.
+#! If <Arg>one</Arg> is given, it is checked that it is the neutral element with respect to <Arg>mult</Arg>.
 DeclareGlobalFunction( "IsLoopFunction" );
 
 #! @BeginExampleSession
@@ -832,7 +832,7 @@ DeclareOperation( "LoopByRightFolder", [ IsRightTransversal ] ); # T or G,H,T, t
 #! Here we collect a few constructors for special types of right quasigroups.
 
 #! @Arguments S[, constructorStyle]
-#! @Returns the projection right quasigroup on the set <Arg>S</Arg> that is, a magma on <Arg>S</Arg> with mutliplication `x*y=x`.
+#! @Returns the projection right quasigroup on the set <Arg>S</Arg> that is, a magma on <Arg>S</Arg> with multiplication `x*y=x`.
 #! We also allow <Arg>S</Arg> to be a positive integer `n`, in which case the underlying set will be `[1..n]`.
 #! @Description Note: The value of <Arg>constructorStyle</Arg>`.checkArguments` of the optional argument <Arg>constructorStyle</Arg>
 #! does not come into play and need not be specified.

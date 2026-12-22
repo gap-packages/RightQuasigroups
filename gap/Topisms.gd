@@ -24,7 +24,7 @@
 #! @Returns `true` or `false`.
 #! @Description In &RightQuasigroups;, homotopisms are represented by a &GAP; category `IsRightQuasigroupHomotopism`
 #! that stores attributes and whose objects can be multiplied and inverted. Homotopisms keep track of the source, the range,
-#! and the three mappings. If the source is equal to the range, the mappins are stored as parent permutations, otherwise
+#! and the three mappings. If the source is equal to the range, the mappings are stored as parent permutations, otherwise
 #! they are stored as parent transformations.
 DeclareCategory( "IsRightQuasigroupHomotopism", IsMultiplicativeElementWithInverse ); 
 # PROG: Not every homotopism is invertible but we allow it as an option.
@@ -79,7 +79,7 @@ DeclareProperty( "IsBijective", IsRightQuasigroupHomotopism );
 #! @Arguments Q1, Q2, f, g, h[, isCanonical ]
 #! @Returns a homotopism from right quasigroup <Arg>Q1</Arg> to right quasigroup <Arg>Q2</Arg>
 #! according to the three mappings <Arg>f</Arg>, <Arg>g</Arg>, <Arg>h</Arg>.
-#! Each of the mappings can be a right quasigroup mappings (with source <Arg>Q1</Arg> and range <Arg>Q2</Arg>),
+#! Each of the mappings can be a right quasigroup mapping (with source <Arg>Q1</Arg> and range <Arg>Q2</Arg>),
 #! or a transformation, or a permutation (where the latter only makes sense if <Arg>Q1</Arg> equals <Arg>Q2</Arg>).
 #! If the optional argument <Arg>isCanonical</Arg> is set to `true`, all transformations/permutations
 #! are understood as canonical (not parent) transformations/permutations.
@@ -150,7 +150,7 @@ DeclareGlobalFunction( "AutotopismRightQuasigroup" );
 #! @BeginGroup 
 #! @GroupTitle Operations with homotopisms
 
-#! <P/>Homotopism can be compared, multiplied (composed from left to right) and inverted (if they are bijective).
+#! <P/>Homotopisms can be compared, multiplied (composed from left to right) and inverted (if they are bijective).
 
 #! @Arguments Q
 #! @Returns the identity autotopism on the right quasigroup <Arg>Q</Arg>. The identity autotopism can also be obtained
@@ -208,7 +208,7 @@ DeclareGlobalFunction( "IsIsotopismRightQuasigroups" );
 DeclareGlobalFunction( "IsIsotopismQuasigroups" );
 
 #! @Arguments Q1, Q2, f, g, h[, isCanonical]
-#! @Returns `true` if the data provided by in the arguments gives rise to an isotopism of right quasigroups (quasigroups, loops).
+#! @Returns `true` if the data provided in the arguments gives rise to an isotopism of right quasigroups (quasigroups, loops).
 #! Accepts the same type of arguments as the constructor `HomotopismRightQuasigroups`.
 DeclareGlobalFunction( "IsIsotopismLoops" );
 
@@ -407,7 +407,7 @@ DeclareOperation( "PrincipalLoopIsotope", [ IsQuasigroup, IsQuasigroupElement, I
 #! and `c` is an element of `G` (and `g` is bijective for quasigroups). The multiplication is then defined on `G`
 #! by `x^f+y^g+c` if `G` is an additive group and by `x^f*y^g*c` otherwise.</Item>
 #! <Item> `(G,f,u,g,v)`, where `G` is a loop, a group, or an additive group,
-#! `f` is an automorphisms of `G`, `g` is an endomorphisms of `G` and `u`, `v` are elements of `G`
+#! `f` is an automorphism of `G`, `g` is an endomorphism of `G` and `u`, `v` are elements of `G`
 #! (and `g` is bijective for quasigroups).
 #! The multiplication is then defined on `G` by `(x^f+u)+(y^g+v)` in the additive case and by
 #! `(x^f*u)*(y^g*v)` otherwise.</Item>
@@ -434,7 +434,7 @@ DeclareGlobalFunction( "RQ_AffineAlgebra" );
 #! @Returns the affine right quasigroup by the arithmetic form <Arg>arg</Arg>.
 #! See above for the possible formats of arithmetic forms. If a loop `G` is part of the arithmetic form,
 #! the right quasigroup is returned as an isotope of <Arg>G</Arg>. In all other cases
-#! the code first internally creates a suitble right quasigroup `G`and then returns
+#! the code first internally creates a suitable right quasigroup `G`and then returns
 #! an isotope of `Q`.
 DeclareGlobalFunction( "AffineRightQuasigroup" );
 
@@ -516,7 +516,7 @@ DeclareGlobalFunction( "AffineQuasigroup" );
 #! <Item> "via domain extension" (for quasigroups and loops only, default method for quasigroups and loops):
 #! attempts to find an isotopism $(f,g,h)$ by iteratively enlarging the domains of $f$, $g$ and $h$,</Item>
 #! <Item> "via principal loop isotopes" (for loops only): constructs principal loop isotopes of $Q1$
-#! one by one and checks if any one of them is isomrphic to $Q2$.</Item>
+#! one by one and checks if any one of them is isomorphic to $Q2$.</Item>
 #! </List>
 
 #! @Arguments Q
@@ -542,7 +542,7 @@ DeclareOperation( "AreEqualIsotopismDiscriminators", [ IsList, IsList ] );
 
 #! @Arguments Q1, Q2
 #! @Returns `false` if the method determined that <Arg>Q1</Arg>, <Arg>Q2</Arg> are not isotopic right 
-#! quasigroups, based on their isotopism discrininators (and some additional invariants in the case of loops).
+#! quasigroups, based on their isotopism discriminators (and some additional invariants in the case of loops).
 #! When `true` is returned, the two right quasigroups might be isotopic.
 DeclareOperation( "ArePossiblyIsotopicRightQuasigroups", [ IsRightQuasigroup, IsRightQuasigroup ] );
 
@@ -630,7 +630,7 @@ DeclareOperation( "IsotopismQuasigroups", [ IsQuasigroup, IsQuasigroup, IsString
 
 #! @Arguments Q1, Q2[, method]
 #! @Returns an isotopism from the loop <Arg>Q1</Arg> onto
-#! the loopp <Arg>Q2</Arg>, if it exists, else returns `fail`.
+#! the loop <Arg>Q2</Arg>, if it exists, else returns `fail`.
 #! The only difference from `IsotopismRightQuasigroups` is that the arguments <Arg>Q1</Arg>, <Arg>Q2</Arg>
 #! must be loops.
 DeclareOperation( "IsotopismLoops", [ IsLoop, IsLoop, IsString ] );
@@ -674,7 +674,7 @@ DeclareOperation( "LoopsUpToIsotopism", [ IsList, IsString ] );
 # applies the first two components of the right quasigroup homotopism t to the list ls of length 2
 DeclareOperation( "RQ_HtpOnPairs", [ IsList, IsRightQuasigroupHomotopism ] );
 
-#! <P/>The autotopism group of a right quasigroup consist of abstract homotopism &GAP; objects. While the group 
+#! <P/>The autotopism group of a right quasigroup consists of abstract homotopism &GAP; objects. While the group 
 #! operations are defined for them, the computation of size, center and other important group theoretical 
 #! concepts is very slow. In this case, &GAP; recommends to use a `NiceMonomorphism` into a group $G$, whose 
 #! representation allows fast generic methods. For autotopisms of a right quasigroup $Q$, $G$ is the 
@@ -701,7 +701,7 @@ DeclareGlobalFunction( "RQ_NiceMonomorphismInverse" );
 
 #! @Arguments Q,gens
 #! @Returns a group consisting of <C>HomotopismRightQuasigroups</C> objects. This group has a
-#! a nice monomorphism to a permutation group of degree $3n$ where $n$ is the order of the 
+#! nice monomorphism to a permutation group of degree $3n$ where $n$ is the order of the 
 #! parent group of <Arg>Q</Arg>.
 DeclareOperation( "RQ_AutotopismGroupByGeneratorsNC", [ IsRightQuasigroup, IsRightQuasigroupHomotopismCollection ] );
 

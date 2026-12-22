@@ -11,7 +11,7 @@
 
 #! <P/>A mapping $f:(Q_1,\cdot)\to (Q_2,*)$ between (right) quasigroups is a **homomorphism**
 #! <Index Subkey="of right quasigroups">homomorphis</Index> if $f(x)*f(y) = f(x\cdot y)$
-#! for every $x,y\in Q_1$. The homomorphism $f$ then automatically preserves divisons.
+#! for every $x,y\in Q_1$. The homomorphism $f$ then automatically preserves divisions.
 #! If $f$ is also a bijection, it is an **isomorphism**<Index Subkey="of right quasigroups">isomorphism</Index>.
 #! If $(Q_1,\cdot)=(Q_2,*)$ then $f$ is an **endomorphism**<Index Subkey="of right quasigroups">endomorphism</Index>.
 #! A bijective endomorphism is an **automorphism**<Index Subkey="of right quasigroups">automorphism</Index>.
@@ -43,7 +43,7 @@ DeclareOperation( "IsLoopHomomorphism", [ IsMapping ] );
 
 #! @Arguments f
 #! @Returns `true` if the mapping <Arg>f</Arg> is an isomorphism of right quasigroups (quasigroups, loops),
-#! else returns `false`. The function checks <Arg>f</Arg> is a bijective right quasigroup (quasigroup, loop) homomorphism.
+#! else returns `false`. The function checks that <Arg>f</Arg> is a bijective right quasigroup (quasigroup, loop) homomorphism.
 #! @Description Mappings returned by `IsomorphismRightQuasigroups` are right quasigroup isomorphisms.
 DeclareOperation( "IsRightQuasigroupIsomorphism", [ IsMapping ] );
 
@@ -125,7 +125,7 @@ DeclareOperation( "IsLoopAutomorphism", [ IsMapping ] );
 #! determined by the images <Arg>imgs</Arg> on the generators <Arg>gens</Arg> of <Arg>Q1</Arg>.
 #! If the list <Arg>gens</Arg> is omitted, `GeneratorsOfRightQuasigroup(`<Arg>Q1</Arg>`)` is used instead.
 #! If the list <Arg>imgs</Arg> is omitted, `GeneratorsOfRightQuasigroup(`<Arg>Q2</Arg>`)` is used instead.
-#! If <Arg>gens</Arg>, <Arg>imgs</Arg> are not of the same length, error is returned.
+#! If <Arg>gens</Arg>, <Arg>imgs</Arg> are not of the same length, an error is returned.
 #! If <Arg>gens</Arg> does not generate <Arg>Q1</Arg>, `fail` is returned.
 #! If the arguments do not define a homomorphism, `fail` is returned.
 DeclareOperation( "RightQuasigroupHomomorphismByImages", [ IsRightQuasigroup, IsRightQuasigroup ] );
@@ -246,7 +246,7 @@ DeclareOperation( "NaturalHomomorphismByNormalSubloopNC", [ IsLoop, IsLoop ] );
 #! can be given.</Item>
 #! <Item>If the optional argument <Arg>isCanonical</Arg> is given and set to `true`, the permutation/transformation
 #! <Arg>f</Arg> is interpreted as a canonical permutation/transformation,
-#! else it is by default interpreted as parent permutation/transformation.
+#! else it is by default interpreted as a parent permutation/transformation.
 #! (See Chapter <Ref Chap="Chapter_Mappings"/>.) </Item>
 #! <Item>See Section <Ref Sect="Section_OptionalArguments"/> for the optional argument <Arg>constructorStyle</Arg>.</Item>
 #! </List>
@@ -285,7 +285,7 @@ DeclareGlobalFunction( "LoopIsomorph" );
 
 #! <P/>To decide if two right quasigroups are isomorphic, &RightQuasigroups; first
 #! calculates some isomorphism invariants and a partition invariant under isomorphisms,
-#! and then determines if there is an isomorphisms that respects the partition.
+#! and then determines if there is an isomorphism that respects the partition.
 
 #! @Arguments Q
 #! @Returns a data structure suitable for isomorphism searches from a right quasigroup `Q`.
@@ -301,7 +301,7 @@ DeclareOperation( "RQ_EfficientGenerators", [ IsRightQuasigroup, IsList ] );
 #! @Arguments dis1, dis2
 #! @Returns `true` if the two isomorphism discriminators `dis1`, `dis2` (each returned by `IsomorphismDiscriminator`)
 #! are equal as discriminators, else returns `false`. If `false` is returned, the two
-#! disriminators correspond to right quasigroups that are not isomorphic. If `true` is returned,
+#! discriminators correspond to right quasigroups that are not isomorphic. If `true` is returned,
 #! the corresponding right quasigroups might be isomorphic.
 DeclareOperation( "AreEqualIsomorphismDiscriminators", [ IsList, IsList ] );
 

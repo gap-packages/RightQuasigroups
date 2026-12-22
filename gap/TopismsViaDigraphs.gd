@@ -18,13 +18,13 @@
 
 #! <P/>Two colored digraphs are isomorphic, if there is a bijection between their vertices, which 
 #! preserves adjacency and colors. Two magmas are isotopic if and only if their associated
-#! colored digraphs are isomorphic. There is a one-to-one correspondance between autotopisms
+#! colored digraphs are isomorphic. There is a one-to-one correspondence between autotopisms
 #! of a magma and the (color preserving) automorphisms of the associated colored digraph. 
 
 #! <P/>We use the BLISS interface of the <Package>Digraphs</Package> package to compute isomorphisms and automorphisms
 #! of colored digraphs. As a by-product of Brendon McKay's graph automorphism algorithm, we obtain 
 #! a **canonical labeling** of $\Gamma$. Canonical labelings may speed up the search for isomorphisms
-#! between colored digraphs. However, canonical labeling of graphs are not uniquely defined, they
+#! between colored digraphs. However, canonical labelings of graphs are not uniquely defined, they
 #! may depend on the software version and the hardware specifications. 
 
 ##########################
