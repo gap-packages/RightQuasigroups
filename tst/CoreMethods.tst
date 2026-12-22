@@ -75,5 +75,12 @@ gap> # exponent
 gap> Exponent( Q );
 100
 gap> 
+gap> # congruence of a proper subloop
+gap> L := AsLoop( SymmetricGroup( 4 ) );;
+gap> S := Subloop( L, [ L[(1,2,3,4)], L[(1,3)] ] );;
+gap> C := LoopCongruenceByPairs( S, [ [ L[()], L[(1,3)(2,4)] ] ] );;
+gap> List( EquivalenceClasses( C ), Size );
+[ 2, 2, 2, 2 ]
+gap> 
 gap> 
 gap> STOP_TEST( "CoreMethods.tst", 10000 );
