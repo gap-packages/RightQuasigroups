@@ -37,7 +37,7 @@ Persons := [
     IsMaintainer := true,
     FirstNames := "Petr",
     LastName := "Vojtěchovský",
-    WWWHome := "http://www.math.du.edu/~petr/",
+    WWWHome := "https://www.cs.du.edu/~petr/",
     Email := "petr@math.du.edu",
     PostalAddress := Concatenation(
                "Department of Mathematics, University of Denver\n",
