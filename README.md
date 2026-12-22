@@ -37,7 +37,7 @@ gap> LoadPackage( "RightQuasigroups" );
 ## Maintainers
 
 * [Gábor P. Nagy](https://www.math.u-szeged.hu/~nagyg), University of Szeged, Hungary.
-* [Petr Vojtěchovský](http://www.math.du.edu/~petr/), University of Denver, Colorado, USA.
+* [Petr Vojtěchovský](https://www.cs.du.edu/~petr/), University of Denver, Colorado, USA.
 
 For questions, remarks and issues please use the [issue tracker](https://github.com/gap-packages/RightQuasigroups/issues).
 
