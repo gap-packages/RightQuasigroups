@@ -825,8 +825,8 @@ end );
 InstallMethod( RQ_AlgebraCongruenceByPartition, "for right quasigroup and partition",
     [ IsRightQuasigroup, IsList ],
 function( Q, parts )
-    local category, n, classes, partition, merge2Parts, mergeParts, done, G, indQ,
-        f, x, y, old_partition, sizes, biggest, blocks, B;
+    local category, n, classes, partition, merge2Parts, done, maps, indQ,
+        f, x, y, old_partition;
     category := CategoryOfRightQuasigroup( Q );
     # checking arguments
     if not ForAll( parts, x -> IsList( x ) and IsSubset( Q, x ) ) then
@@ -851,44 +851,26 @@ function( Q, parts )
         od;
         return true;
     end;
-    mergeParts := function( ls ) # merges parts of partition so that all elements of <ls> are in the same part
-        local x, y;
-        if IsEmpty( ls ) then return true; fi;
-        x := ls[1];
-        for y in ls{[2..Length(ls)]} do
-            merge2Parts(x,y);
-        od;
-        return true;
-    end;
     # prepare variables
     done := false;
     if category = IsRightQuasigroup then 
-        G := RightMultiplicationGroup( Q );
+        maps := Concatenation( GeneratorsOfGroup( RightMultiplicationGroup( Q ) ), LeftSection( Q ) ); # left section consists of transformations only
     else
-        G := MultiplicationGroup( Q );
+        maps := GeneratorsOfGroup( MultiplicationGroup( Q ) );
     fi;
     indQ := ParentInd( Q );
     # main loop
     while not done do
         old_partition := ShallowCopy( partition );
-        # find biggest part
-        sizes := List( [1..n], i -> Length( Positions( partition, i ) ) );
-        biggest := Position( sizes, Maximum( sizes ) );
-        # find blocks of G so that a block will contain the biggest part
-        blocks := Blocks( G, [1..n], Filtered([1..n], i -> partition[i]=biggest) );
-        # merge parts of partition across blocks
-        for B in blocks do 
-            mergeParts( B );
-        od;
-        if category = IsRightQuasigroup then # for right quasigroups, merge parts by left translations
-            for f in LeftSection( Q ) do # left section consists of transformations only
-                for x in indQ do for y in indQ do
-                    if x<y and partition[x] = partition[y] then # x and y are related
-                        merge2Parts( x^f, y^f );  # thus relate f(x) and f(y)
-                    fi;
-                od; od;
+        # merge parts so that each map in <maps> sends related elements to related elements
+        for f in maps do
+            for x in indQ do
+                y := Position( partition, partition[x] ); # representative of the part of x
+                if x<>y then
+                    merge2Parts( x^f, y^f );
+                fi;
             od;
-        fi;
+        od;
         # recalculating the equivalence relation and partition
         parts := List([1..Maximum(partition)], i -> Filtered( [1..n], j -> partition[j]=i ) );
         classes := EquivalenceClasses( EquivalenceRelationByPartition( Domain([1..n]), parts ) );
