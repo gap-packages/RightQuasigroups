@@ -10,7 +10,7 @@
 #! <P/>Dr&#225;pal 
 #! <Cite Key="DrapalCD"/>
 #! described two prominent families of extensions of Moufang loops. The common feature of these extensions is that
-#! they modify multiplication tables of groups or other Moufang loops in exactly one quarter of the mutliplication table.
+#! they modify multiplication tables of groups or other Moufang loops in exactly one quarter of the multiplication table.
 
 #! It turns out that these extensions suffice to obtain all nonassociative Moufang loops of order at most 64 if one starts with so-called Chein loops.
 #! We call the two constructions **Moufang modifications**<Index Subkey="Moufang">modification</Index>. The library of Moufang loops 
@@ -43,7 +43,7 @@ DeclareOperation( "RQ_DVSigma", [ IsInt, IsInt ] );
 
 #! @Arguments Q, S, a, h
 #! @Returns The cyclic modification of a Moufang loop <Arg>Q</Arg> obtained from <Arg>S</Arg>, <Arg>a</Arg>$=\alpha$ and <Arg>h</Arg> as described below.
-#! We allow <Arg>S</Arg> to be normal subloop of <Arg>L</Arg> or a list of elements of <Arg>L</Arg> generating a normal subloop.
+#! We allow <Arg>S</Arg> to be a normal subloop of <Arg>L</Arg> or a list of elements of <Arg>L</Arg> generating a normal subloop.
 #! The returned loop will always be index based.
 #! @Description Assume that $Q$ is a Moufang loop with a normal subloop $S$ such that $Q/S$ is a cyclic group of order $2m$.
 #! Let $h\in S\cap Z(L)$. Let $\alpha$ be a generator of $Q/S$ and write $Q = \bigcup_{i\in M} \alpha^i$, where
@@ -64,7 +64,7 @@ DeclareGlobalFunction( "LoopByCyclicModification" );
 #! We allow <Arg>S</Arg> to be normal subloop of <Arg>L</Arg> or a list of elements of <Arg>L</Arg> generating a normal subloop.
 #! The returned loop will always be index based.
 #! @Description Let $Q$ be a Moufang loop with a normal subloop $S$ such that $Q/S$ is a dihedral group of order $4m$,
-#! with $m\ge 1$. Let $M$ and $\sigma$ be efined as in the cyclic case. Let $\beta$, $\gamma$ be two involutions
+#! with $m\ge 1$. Let $M$ and $\sigma$ be defined as in the cyclic case. Let $\beta$, $\gamma$ be two involutions
 #! of $Q/S$ such that $\alpha=\beta\gamma$ generates a cyclic subgroup of $Q/S$ of order $2m$. Let $e\in\beta$
 #! and $f\in\gamma$ be arbitrary. Then $Q$ can be written as a disjoint union $Q=\bigcup_{i\in M}(\alpha^i\cup e\alpha^i)$,
 #! and also $Q=\bigcup_{i\in M}(\alpha^i\cup \alpha^if)$. Let $G_0=\bigcup_{i\in M}\alpha^i$, and $G_1=L\setminus G_0$.

@@ -72,7 +72,7 @@ Let $Q=(Q,\cdot,/,\ldiv)$ be a quasigroup and $\sim$ an equivalence relation on 
 \end{enumerate}
 \end{proposition}
 \begin{proof}
-If $\sim$ is a quasigroup congruence then the certainly the conditions of (i) and (ii) holds. Conversely, suppose that the condition of (i) holds and let $x,y,u,v\in Q$ be such that $x\sim y$ and $u\sim v$. Since $u\sim v$, we have $x = (x/u\cdot u)\sim (x/u\cdot v)$ and therefore $x/v \sim ((x/u\cdot v)/v) = x/u$. Also, from $x\sim y$ we get $x/v\sim y/v$. Therefore $x/u\sim x/v\sim y/v$. Dually, $x\ldiv u\sim y\ldiv v$. Hence $\sim$ is a quasigroup congruence.
+If $\sim$ is a quasigroup congruence then certainly the conditions of (i) and (ii) hold. Conversely, suppose that the condition of (i) holds and let $x,y,u,v\in Q$ be such that $x\sim y$ and $u\sim v$. Since $u\sim v$, we have $x = (x/u\cdot u)\sim (x/u\cdot v)$ and therefore $x/v \sim ((x/u\cdot v)/v) = x/u$. Also, from $x\sim y$ we get $x/v\sim y/v$. Therefore $x/u\sim x/v\sim y/v$. Dually, $x\ldiv u\sim y\ldiv v$. Hence $\sim$ is a quasigroup congruence.
 
 If $Q$ is finite, the condition of (i) reduces to the condition of (ii) by the usual trick: $R_u^{-1}=R_u^{n-1}$ and $L_u^{-1}=L_u^{m-1}$ for suitable $n$ and $m$.
 \end{proof}
@@ -307,11 +307,11 @@ Hence an isotopism $(f,g,h)$ with given components $f$ and $h$ exists if and onl
 Part (ii) is obvious.
 \end{proof} 
 
-If $(Q,\cdot)$ is a groupoid and $x\in Q$, let $m_x=m_x(Q)$ be the sorted list $(m_{x,y}:y\in Q)$, where $m_{x,y}=|\{z\in Q:xy=z\}|$, that is, $m_{x,y}$ counts the number of occurrences of $y$ in the row indexed by $x$. Since the effect of an isotopism $(f,g,h):(Q_1,\cdot)\to (Q_2,*)$ on a multplication table is to rename rows by $f$, rename columns by $g$ and re rename entries by $h$, we must have $m_x(Q_1) = m_{f(x)}(Q_2)$. 
+If $(Q,\cdot)$ is a groupoid and $x\in Q$, let $m_x=m_x(Q)$ be the sorted list $(m_{x,y}:y\in Q)$, where $m_{x,y}=|\{z\in Q:xy=z\}|$, that is, $m_{x,y}$ counts the number of occurrences of $y$ in the row indexed by $x$. Since the effect of an isotopism $(f,g,h):(Q_1,\cdot)\to (Q_2,*)$ on a multiplication table is to rename rows by $f$, rename columns by $g$ and rename entries by $h$, we must have $m_x(Q_1) = m_{f(x)}(Q_2)$. 
 
-The sorted list $(m_x:x\in Q)$ is therefore an isotopism invariant. Moreover, while searching for an isotopism $(f,g,h):Q_1\to Q_2$, we must select $f(x)\in\{y\in Q_2:m_y(Q_2)=m_x(Q_1)\}$. This severely restricts $f$ for random $Q_1$. The above lemma then allows us to calculate $h$ from a single entry $g(e)$, and the we can easily decide if a suitable $g$ exists by solving the perfect matching problem.
+The sorted list $(m_x:x\in Q)$ is therefore an isotopism invariant. Moreover, while searching for an isotopism $(f,g,h):Q_1\to Q_2$, we must select $f(x)\in\{y\in Q_2:m_y(Q_2)=m_x(Q_1)\}$. This severely restricts $f$ for random $Q_1$. The above lemma then allows us to calculate $h$ from a single entry $g(e)$, and then we can easily decide if a suitable $g$ exists by solving the perfect matching problem.
 
-\subsection{Method via perfect matchings with automorphisms groups}
+\subsection{Method via perfect matchings with automorphism groups}
 
 The invariant $(m_x:x\in X)$ is useless for quasigroups. The perfect matching idea still applies but it is not practical to check all possible permutations $f$. It suffices to work modulo $\mathrm{Aut}(Q_1)$, which sometimes helps.
 

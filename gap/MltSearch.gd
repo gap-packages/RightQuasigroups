@@ -25,7 +25,7 @@
 #! the price is a much bigger memory consumption. The value of `depth`
 #! is automatically and optimally chosen if in the permutation group `G`
 #! there are "not many" permutations fixing `depth` elements. The optional
-#! argument `depth` can be ommmitted, or set to `depth=2` with no harm.</Item>
+#! argument `depth` can be omitted, or set to `depth=2` with no harm.</Item>
 #! <Item>The second optional argument `infolevel` determines the amount of information
 #! reported during the search. With `infolevel=0`, no information is reported.
 #! With `infolevel=1`, information on timing and hits is reported.
@@ -34,7 +34,7 @@
 
 #! @Arguments G[, depth[, infolevel]]
 #! @Returns a (possibly empty) list of right sections of all loops $Q$ such that $\mathrm{Mlt}(Q)\le G$.
-#! Returns `fail` is something is wrong with the arguments.
+#! Returns `fail` if something is wrong with the arguments.
 DeclareOperation( "AllLoopsWithMltInGroup", [IsGroup] );
 
 #! @Arguments G[, depth[, infolevel]]

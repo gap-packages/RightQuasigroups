@@ -157,7 +157,7 @@ DeclareProperty( "HasLeftInverseProperty", IsLoop );
 #! @Description A loop $Q$ has the <Index>right inverse property</Index>**right inverse property**
 #! (resp. <Index>left inverse property</Index>**left inverse property**)
 #! if $(xy)y^r=x$ (resp. $x^\ell(xy)=y$) holds for all $x,y\in Q$. It has the
-#! <Index>inverse property</Index>**inverse property** if it is has the right inverse property
+#! <Index>inverse property</Index>**inverse property** if it has the right inverse property
 #! and the left inverse property. In all three cases, the loop automatically has two-sided inverses.
 DeclareProperty( "HasInverseProperty", IsLoop );
 
@@ -167,7 +167,7 @@ DeclareProperty( "HasInverseProperty", IsLoop );
 #! @Returns `true` if the loop `Q` has the weak inverse property.
 #! @Description A loop $Q$ has the <Index>weak inverse property</Index>**weak inverse property**
 #! if $(xy)^\ell x = y^\ell$ holds for all $x,y\in Q$. The dual identity $x(yx)^r = y^r$ is equivalent
-#! to the weak inverse property. A weak inverse property loop does not necessarily posses 
+#! to the weak inverse property. A weak inverse property loop does not necessarily possess 
 #! two-sided inverses.
 DeclareProperty( "HasWeakInverseProperty", IsLoop );
 
@@ -183,11 +183,11 @@ DeclareProperty( "HasAutomorphicInverseProperty", IsLoop );
 #! @Description A loop $Q$ has the <Index>automorphic inverse property</Index>**automorphic
 #! inverse property** if $(xy)^r = x^r y^r$ holds for all $x,y\in Q$ (the dual identity
 #! $(xy)^\ell = x^\ell y^\ell$ is equivalent to it in loops). An automorphic inverse property loop does
-#! not necessarily posses two-sided inverses. A loop $Q$ has the <Index>antiautomorphic inverse
+#! not necessarily possess two-sided inverses. A loop $Q$ has the <Index>antiautomorphic inverse
 #! property</Index>**antiautomorphic inverse property** if $(xy)^r = y^r x^r$ holds
 #! for all $x,y\in Q$ (the dual identity $(xy)^\ell = y^\ell x^\ell$ is equivalent to it in loops). 
 #! An antiautomorphic inverse property loop automatically possesses two-sided inverses and
-#! the definining identity can therefore be restated as $(xy)^{-1}=y^{-1}x^{-1}$.
+#! the defining identity can therefore be restated as $(xy)^{-1}=y^{-1}x^{-1}$.
 DeclareProperty( "HasAntiautomorphicInverseProperty", IsLoop );
 
 #! @EndGroup
@@ -201,7 +201,7 @@ DeclareProperty( "HasAntiautomorphicInverseProperty", IsLoop );
 #! if two of its three variables occur once on each side, the third variable occurs twice on each side,
 #! and the order in which the variables appear on both sides is the same, cf. $((xy)x)z=x(y(xz))$.
 #! A variety of loops is of <Index>variety of Bol-Moufang type</Index>**Bol-Moufang type**
-#! if it is defined by a single identity of Bol-Moufang type. It can be shown that there are precisey
+#! if it is defined by a single identity of Bol-Moufang type. It can be shown that there are precisely
 #! 14 varieties of loops of Bol-Moufang type; the 11 varieties included in the list below plus the already
 #! introduced associative loops (aka groups), flexible loops, left alternative loops and right alternative loops.
 
@@ -260,7 +260,7 @@ DeclareProperty( "IsRightNuclearSquareLoop", IsLoop );
 #! @Returns `true` if `Q` is a <Index>nuclear square loop</Index>**nuclear square loop**
 #! (that is, a loop where the square of every element lies in the nucleus), else returns `false`.
 #! The variety of nuclear square loops is technically not of Bol-Moufang type,
-#! but can be obtained by interesecting varieties of Bol-Moufang type.
+#! but can be obtained by intersecting varieties of Bol-Moufang type.
 DeclareProperty( "IsNuclearSquareLoop", IsLoop );
 
 # POWER ALTERNATIVE LOOPS
@@ -335,12 +335,12 @@ DeclareProperty( "IsOsbornLoop", IsLoop );
 
 #! @Arguments Q
 #! @Returns `true` if `Q` is a code loop, else returns `false`.
-#! A loop $Q$ is a <Index>code loop</Index>**code loop** if it a Moufang loop containing a central subloop $Z$ of size $2$
+#! A loop $Q$ is a <Index>code loop</Index>**code loop** if it is a Moufang loop containing a central subloop $Z$ of size $2$
 #! such that $Q/Z$ is an elementary abelian $2$-group.
 DeclareProperty( "IsCodeLoop", IsLoop );
 
 #! @Arguments Q
-#! @Returns `true` if `Q` is a Steiner loop, else retunrs `false`.
+#! @Returns `true` if `Q` is a Steiner loop, else returns `false`.
 #! A loop $Q$ is a <Index>Steiner loop</Index>**Steiner loop** if it is an inverse property loop
 #! of exponent at most $2$.
 DeclareProperty( "IsSteinerLoop", IsLoop );
@@ -349,7 +349,7 @@ DeclareProperty( "IsSteinerLoop", IsLoop );
 #! @GroupTitle Bruck loops
 
 #! <P/>A loop $Q$ is a <Index>right Bruck loop</Index>**right Bruck loop** (aka **right K-loop**) if
-#! it is right Bol an has the automorphic inverse property. A loop $Q$ is a <Index>left Bruck loop</Index>
+#! it is right Bol and has the automorphic inverse property. A loop $Q$ is a <Index>left Bruck loop</Index>
 #! **left Bruck loop** (aka **left K-loop**) if it is left Bol and has the automorphic inverse property.
 
 #! @Arguments Q
@@ -369,7 +369,7 @@ DeclareSynonymAttr( "IsLeftKLoop", IsLeftBruckLoop );
 #! @GroupTitle Automorphic loops
 
 #! <P/>A loop $Q$ is a <Index>right automorphic loop</Index>**right automorphic loop** (aka **right A-loop**) if
-#! all right inner mapping of $Q$ are automorphisms of $Q$. 
+#! all right inner mappings of $Q$ are automorphisms of $Q$. 
 #! A loop $Q$ is a <Index>middle automorphic loop</Index>
 #! **middle automorphic loop** (aka **middle A-loop**) if all its middle inner mappings are automorphisms of $Q$.
 #! A loop $Q$ is a <Index>left automorphic loop</Index>

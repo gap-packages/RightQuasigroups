@@ -108,7 +108,7 @@ DeclareProperty( "IsFaithfulQuandle", IsRightQuasigroup );
 #! @Section Constructors for racks
 
 #! <P/>The projection right quasigroup is automatically a quandle. We support `ProjectionRack` and
-#! `ProjectionQuandle` as a synonym of `ProjectionRightQuasigroup`.
+#! `ProjectionQuandle` as synonyms of `ProjectionRightQuasigroup`.
 
 DeclareSynonym( "ProjectionRack", ProjectionRightQuasigroup );
 DeclareSynonym( "ProjectionQuandle", ProjectionRightQuasigroup );
@@ -133,7 +133,7 @@ DeclareOperation( "PermutationalRack", [ IsPosInt, IsPerm ] );
 #! @Arguments  n [, constructorStyle]
 #! @Returns the cyclic rack on `[1..`<Arg>n</Arg>`]`, that is, the
 #! rack on `[1..`<Arg>n</Arg>`]` with multiplication `x*y = x+1`, where the addition is with wraparound. 
-#! This is the same as permutational rack via the <Arg>n</Arg>-cycle `(1,2,...,`<Arg>n</Arg>`)`.
+#! This is the same as the permutational rack via the <Arg>n</Arg>-cycle `(1,2,...,`<Arg>n</Arg>`)`.
 DeclareOperation( "CyclicRack", [ IsPosInt ] );
 
 #! <P/>A rack is **affine**<Index>affine rack</Index> if it is an affine right quasigroup over an abelian group
@@ -195,7 +195,7 @@ DeclareGlobalFunction( "AffineRack" );
 DeclareOperation( "IsAffineQuandleArithmeticForm", [ IsPosInt, IsInt ] );
 
 #! @Arguments arg[, constructorStyle]
-#! @Returns the affine quande with arithmetic form <Arg>arg</Arg>. See above for allowed
+#! @Returns the affine quandle with arithmetic form <Arg>arg</Arg>. See above for allowed
 #! arithmetic forms. The synonym `AlexanderQuandle` is also supported.
 DeclareGlobalFunction( "AffineQuandle" );
 

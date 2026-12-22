@@ -14,7 +14,7 @@
 #! $\mathrm{Nuc}_r(Q) = \{z\in Q:x(yz)=(xy)z$ for all $x,y\in Q\}$ (resp.
 #! $\mathrm{Nuc}_m(Q) = \{y\in Q:x(yz)=(xy)z$ for all $x,z\in Q\}$,
 #! $\mathrm{Nuc}_\ell(Q) = \{x\in Q:x(yz)=(xy)z$ for all $y,z\in Q\}$).
-#! The <Index>nucles</Index>**nucleus** $\mathrm{Nuc}(Q)$ of $Q$ is the intesection of the three nuclei.
+#! The <Index>nucles</Index>**nucleus** $\mathrm{Nuc}(Q)$ of $Q$ is the intersection of the three nuclei.
 
 #! <P/>In the finite case, each of the four nuclei is either an empty set or a subalgebra. 
 #! For loops, each of the four nuclei is always a subloop.
@@ -54,7 +54,7 @@ DeclareSynonymAttr( "NucleusOfLoop", Nuc );
 #! @EndGroup
 
 #! @Arguments Q
-#! @Returns the commutant of the rigt quasigroup `Q`, a possibly empty subset of `Q`.
+#! @Returns the commutant of the right quasigroup `Q`, a possibly empty subset of `Q`.
 DeclareAttribute( "Commutant", IsRightQuasigroup );
 
 #! @Arguments Q
@@ -156,7 +156,7 @@ DeclareAttribute( "DerivedLength", IsLoop );
 
 #! @Arguments Q, A, B
 #! @Returns the commutator of normal subloops `A`, `B` of the loop `Q`, that is, $[A,B]_Q$. For finite loops,
-#! $[A,B]_Q$ is the smallest normal subloop of $Q$ contaning the elements $R_{b_1,c_1}(a)/R_{b_2,c_2}(a)$,
+#! $[A,B]_Q$ is the smallest normal subloop of $Q$ containing the elements $R_{b_1,c_1}(a)/R_{b_2,c_2}(a)$,
 #! $L_{b_1,c_1}(a)/L_{b_2,c_2}(a)$, $T_{b_1}(a)/T_{b_2}(a)$, where $a\in A$, $b_1/b_2\in B$, $c_1/c_2\in B$
 #! and where $R_{x,y}$, $L_{x,y}$, $T_x$ are the standard inner mappings of $Q$.
 DeclareOperation( "CommutatorOfNormalSubloops", [ IsLoop, IsLoop, IsLoop ] );

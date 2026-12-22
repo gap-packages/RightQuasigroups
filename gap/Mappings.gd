@@ -19,7 +19,7 @@
 #! in quasigroups, automorphisms, etc.).</Item>
 #! </List>
 
-#! <P/>Moreveor, for a fixed right quasigroup `Q`, permutations can be understood in two ways:
+#! <P/>Moreover, for a fixed right quasigroup `Q`, permutations can be understood in two ways:
 #! <List>
 #! <Item>**Parent permutations**<Index Subkey="parent">permutation</Index>, 
 #! whose indexing is based on the parent indices of elements of `Q`. More precisely,
@@ -183,7 +183,7 @@ DeclareOperation( "IsLoopMapping", [ IsMapping ] );
 #! and range <Arg>Q2</Arg> determined by the transformation <Arg>f</Arg>.
 #! If the optional argument is not given, it is checked that <Arg>f</Arg> is a parent transformation
 #! from `Q1` to `Q2`, and then the returned mapping `m` satisfies `(Q1.i)^m = Q2.j` iff `i^f=j`.
-#! If the optional argument is set to `true`, is it checked that <Arg>f</Arg> is a canonical
+#! If the optional argument is set to `true`, it is checked that <Arg>f</Arg> is a canonical
 #! transformation, and then the returned mapping `m` satisfies
 #! `(Elements(Q1)[i])^m = Elements(Q2)[j]` iff `i^f=j`.
 #! @Description In the form `AsRightQuasigroupMapping( `<Arg>Q</Arg>`, `<Arg>f</Arg>`[, `<Arg>isCanonical</Arg>`] )`,
@@ -269,18 +269,18 @@ DeclareOperation( "IsParentTransformation", [ IsRightQuasigroup, IsRightQuasigro
 #! If the argument is a right quasigroup mapping `m` with source `Q1` and range `Q2`, returns
 #! a transformation `t` such that `i^t=j` iff `Elements(Q1)[i]^m = Elements(Q2)[j]`.
 #! If the arguments are two right quasigroups `Q1`, `Q2` and their parent transformation `m`,
-#! returns a tranformation `t` such that `i^t=j` iff `ParentInd(Q1)[i]^m = ParentInd(Q2)[j]`.
+#! returns a transformation `t` such that `i^t=j` iff `ParentInd(Q1)[i]^m = ParentInd(Q2)[j]`.
 #! If the arguments are a right quasigroup `Q` and its parent permutation `m`,
-#! returns a tranformation `t` such that `i^t=j` iff `ParentInd(Q)[i]^m = ParentInd(Q)[j]`.
+#! returns a transformation `t` such that `i^t=j` iff `ParentInd(Q)[i]^m = ParentInd(Q)[j]`.
 DeclareOperation( "AsCanonicalTransformation", [ IsMapping ] );
 
 #! @Returns the parent transformation determined by the argument(s) <Arg>arg</Arg>.
 #! If the argument is a right quasigroup mapping `m` with source `Q1` and range `Q2`, returns
 #! a transformation `t` such that `i^t=j` iff `(Q1.i)^m = Q2.j` (for `i` in `ParentInd(Q1)`).
 #! If the arguments are two right quasigroups `Q1`, `Q2` and their canonical transformation `m`,
-#! returns a tranformation `t` such that `ParentInd(Q1)[i]^t=ParentInd(Q2)[j]` iff `i^m = j`.
+#! returns a transformation `t` such that `ParentInd(Q1)[i]^t=ParentInd(Q2)[j]` iff `i^m = j`.
 #! If the arguments are a right quasigroup `Q` and its canonical permutation `m`,
-#! returns a tranformation `t` such that `ParentInd(Q)[i]^t=ParentInd(Q)[j]` iff `i^m = j`.
+#! returns a transformation `t` such that `ParentInd(Q)[i]^t=ParentInd(Q)[j]` iff `i^m = j`.
 #! @Description See `ParentInd`, too.
 DeclareOperation( "AsParentTransformation", [ IsMapping ] );
 
